@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DLT Registration - Xtend</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="sandesha logo.jpeg" alt="Sandesha">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="dlt-registration.html" class="active">DLT Registration</a></li>
+                <li><a href="rcs-registration.html">RCS Registration</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- DLT Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>DLT Registration</h1>
+            <p>Register your business for DLT compliance - Quick & Easy Process</p>
+        </div>
+    </section>
+
+    <!-- DLT Info Section -->
+    <section class="dlt-info-section">
+        <div class="container">
+            <div class="dlt-info-content">
+                <h2>What is DLT Registration?</h2>
+                <p>Distributed Ledger Technology (DLT) registration is mandatory for all businesses sending promotional or transactional SMS in India. It ensures transparency and protects customers from spam messages.</p>
+                
+                <div class="dlt-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Compliance</h4>
+                        <p>Stay compliant with TRAI regulations</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <h4>Verified</h4>
+                        <p>Get your business verified</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-rocket"></i>
+                        <h4>Fast Approval</h4>
+                        <p>Quick registration process</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DLT Registration Form -->
+    <section class="dlt-form-section">
+        <div class="container">
+            <div class="dlt-form-wrapper">
+                <h2>Register for DLT</h2>
+                <p class="form-subtitle">Fill in your details and we'll help you get registered</p>
+                
+                <form class="dlt-form" id="dltForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="personalEmail">Personal Email ID <span class="required">*</span></label>
+                            <input type="email" id="personalEmail" name="personalEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="companyName">Company Name <span class="required">*</span></label>
+                            <input type="text" id="companyName" name="companyName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="companyEmail">Company Email ID <span class="required">*</span></label>
+                            <input type="email" id="companyEmail" name="companyEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="businessType">Business Type <span class="required">*</span></label>
+                            <select id="businessType" name="businessType" required>
+                                <option value="">Select Business Type</option>
+                                <option value="proprietorship">Proprietorship</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="private-limited">Private Limited</option>
+                                <option value="public-limited">Public Limited</option>
+                                <option value="llp">LLP</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gstNumber">GST Number (Optional)</label>
+                        <input type="text" id="gstNumber" name="gstNumber">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalInfo">Additional Information</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Any specific requirements or questions..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                            <span>I agree to the terms and conditions and authorize Xtend to process my DLT registration</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> Submit Registration
+                    </button>
+                </form>
+            </div>
+
+            <!-- Side Info -->
+            <div class="dlt-side-info">
+                <div class="info-card">
+                    <h3>Required Documents</h3>
+                    <ul class="doc-list">
+                        <li><i class="fas fa-file-alt"></i> Company Registration Certificate</li>
+                        <li><i class="fas fa-file-alt"></i> GST Certificate (if applicable)</li>
+                        <li><i class="fas fa-file-alt"></i> PAN Card</li>
+                        <li><i class="fas fa-file-alt"></i> Address Proof</li>
+                        <li><i class="fas fa-file-alt"></i> Authorized Signatory ID</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Need Help?</h3>
+                    <p>Our team is here to assist you with the registration process.</p>
+                    <div class="contact-quick">
+                        <p><i class="fas fa-phone"></i> +91 93738 90231</p>
+                        <p><i class="fas fa-envelope"></i> sales@xtend.online</p>
+                    </div>
+                </div>
+
+                <div class="info-card highlight">
+                    <h3>Why Choose Us?</h3>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check"></i> Expert guidance</li>
+                        <li><i class="fas fa-check"></i> Fast processing</li>
+                        <li><i class="fas fa-check"></i> Complete support</li>
+                        <li><i class="fas fa-check"></i> Affordable pricing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Xtend Online Media</h3>
+                    <p>Your trusted partner in digital communication solutions</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="dlt-registration.html">DLT Registration</a></li>
+                        <li><a href="rcs-registration.html">RCS Registration</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> sales@xtend.online</p>
+                    <p><i class="fas fa-phone"></i> +91 93738 90231</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 All Rights Reserved. Design & Developed By Xtend Online Media Private Limited</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
